@@ -11,4 +11,4 @@ No build step or JavaScript is required. GitHub Pages can serve the repository r
 
 The Lovable editor badge and framework hydration scripts are not included: they are hosting/editor scaffolding, not portfolio functionality. The source site's `noindex,nofollow` setting is preserved. This is not access control; the repository and any published Pages site remain public.
 
-Do not merge the copy branch until publication is approved. This change does not change Pages configuration.
+Changes pushed to `main` automatically deploy to `https://kyuyeun.github.io/` via GitHub Pages.
